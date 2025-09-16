@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #b5f4f7, #5197dd);
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 0 15px;
+}
+
+.search-box input {
+    width: 100%;
+    max-width: 400px;
+    padding: 15px 20px;
+    border: none;
+    outline: none;
+    background: #b5f4f7;
+    border-radius: 30px;
+    font-size: 16px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.search-box button {
+    padding: 15px 25px;
+    border: none;
+    outline: none;
+    background: #737373;
+    color: rgb(255, 255, 255);
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    white-space: nowrap;
+}
+
+.search-box button:hover {
+    background: #03045e;
+}
+
+.weather-container {
+    background: rgb(20 242 20 / 0%);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 3px 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.weather-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.city-name {
+    font-size: 32px;
+    font-weight: bold;
+    color: #f99736;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+
+.weather-icon {
+    margin-bottom: 20px;
+}
+
+.weather-icon img {
+    width: 100px;
+    height: 100px;
+}
+
+.temperature {
+    font-size: 48px;
+    font-weight: bold;
+    color: #f78f44;
+    margin-bottom: 10px;
+}
+
+.description {
+    font-size: 24px;
+    color: #666;
+    text-transform: capitalize;
+}
+
+.weather-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    background: rgb(16 234 255 / 31%);
+    border-radius: 15px;
+}
+
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    background: #25a2ff;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.detail-item i {
+    font-size: 24px;
+    color: #fa9140;
+}
+
+.detail-item div {
+    font-size: 16px;
+    color: #333;
+}
+
+/* Responsive breakpoints */
+@media (max-width: 1200px) {
+    .container {
+        max-width: 95%;
+    }
+}
+
+@media (max-width: 992px) {
+    .weather-details {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    .weather-container {
+        padding: 20px;
+    }
+
+    .city-name {
+        font-size: 24px;
+    }
+
+    .temperature {
+        font-size: 36px;
+    }
+
+    .description {
+        font-size: 20px;
+    }
+
+    .weather-details {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .detail-item {
+        padding: 10px;
+    }
+
+    .detail-item i {
+        font-size: 20px;
+    }
+
+    .detail-item div {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 576px) {
+    body {
+        padding: 10px;
+    }
+
+    .search-box {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .search-box input {
+        max-width: 100%;
+    }
+
+    .search-box button {
+        width: 100%;
+        max-width: 200px;
+    }
+
+    .weather-container {
+        padding: 15px;
+    }
+
+    .city-name {
+        font-size: 20px;
+    }
+
+    .temperature {
+        font-size: 32px;
+    }
+
+    .description {
+        font-size: 18px;
+    }
+
+    .weather-details {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .detail-item {
+        padding: 12px;
+    }
+
+    .weather-icon img {
+        width: 80px;
+        height: 80px;
+    }
+}
+
+@media (max-width: 375px) {
+    .city-name {
+        font-size: 18px;
+    }
+
+    .temperature {
+        font-size: 28px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+    .detail-item div {
+        font-size: 13px;
+    }
+}
+
+/* Add smooth transitions for better UX */
+.weather-container,
+.detail-item,
+.search-box input,
+.search-box button {
+    transition: all 0.3s ease;
+}
